@@ -47,7 +47,7 @@ param(
     [string] $Msys2Root = 'C:\msys64',
     [switch] $SkipSubmodules,
     [switch] $PublishToNas,
-    [string] $NasRoot = '\\nas\Apps\installers\sunshine'
+    [string] $NasRoot = '\\nas\Apps\Custom Apps\Sunshine'
 )
 
 $ErrorActionPreference = 'Stop'
