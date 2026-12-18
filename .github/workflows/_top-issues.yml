@@ -20,6 +20,7 @@ concurrency:
 jobs:
   top-issues:
     name: Top issues
+    if: github.repository_owner == 'LizardByte'
     uses: LizardByte/.github/.github/workflows/__call-top-issues.yml@master
     permissions:
       contents: read

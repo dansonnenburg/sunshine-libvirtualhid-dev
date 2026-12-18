@@ -26,6 +26,7 @@ concurrency:
 jobs:
   update-docs:
     name: Update docs
+    if: github.repository_owner == 'LizardByte'
     uses: LizardByte/.github/.github/workflows/__call-update-docs.yml@master
     permissions: {}
     with:

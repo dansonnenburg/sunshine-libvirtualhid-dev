@@ -22,6 +22,7 @@ concurrency:
 jobs:
   update-winget-repo:
     name: Update Winget repo
+    if: github.repository_owner == 'LizardByte'
     uses: LizardByte/.github/.github/workflows/__call-update-winget-repo.yml@master
     permissions:
       contents: read

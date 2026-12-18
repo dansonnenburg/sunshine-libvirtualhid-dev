@@ -16,6 +16,7 @@ on:
 jobs:
   update-blog:
     name: Update blog
+    if: github.repository_owner == 'LizardByte'
     uses: LizardByte/.github/.github/workflows/__call-release-notifier.yml@master
     permissions:
       contents: read

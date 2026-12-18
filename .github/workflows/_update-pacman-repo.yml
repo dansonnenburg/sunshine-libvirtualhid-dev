@@ -22,6 +22,7 @@ concurrency:
 jobs:
   update-pacman-repo:
     name: Update pacman repo
+    if: github.repository_owner == 'LizardByte'
     uses: LizardByte/.github/.github/workflows/__call-update-pacman-repo.yml@master
     permissions:
       contents: read
